@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sri Tech Associates | Turnkey Interior Fit-Out, Civil &amp; MEP Contractors</title>
+  <meta name="description" content="Sri Tech Associates is a turnkey interior and construction company delivering civil works, interior fit-out, electrical, plumbing, HVAC and signage for restaurants, retail stores, offices and homes.">
+  <meta name="theme-color" content="#121212">
+  <meta property="og:title" content="Sri Tech Associates | Turnkey Interior &amp; Construction Solutions">
+  <meta property="og:description" content="Civil works, MEP services, interior fit-out and signage, delivered end to end from concept to handover.">
+  <meta property="og:image" content="images/web/svc-interiors.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="vendor/lenis.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/web/favicon.png">
+  <noscript><style>.gate { display: none !important; }</style></noscript>
+  <script>
+    // The welcome page shows once per browser visit (session)
+    try { if (sessionStorage.getItem("st-gate-seen") === "1") document.documentElement.classList.add("gate-seen"); } catch (e) {}
+  </script>
+</head>
+<body data-page="home">
+
+  <!-- ============ WELCOME GATE (press the logo to enter) ============ -->
+  <div class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" aria-describedby="gate-lead">
+
+    <div class="gate__inner">
+      <p class="eyebrow eyebrow--light gate__eyebrow"><span class="dot"></span>Turnkey interiors · Civil · MEP</p>
+
+      <button class="gate__logo" type="button" disabled aria-label="Enter the Sri Tech Associates website">
+        <svg class="gate__ring" viewBox="0 0 100 100" aria-hidden="true">
+          <defs><path id="gate-circle" d="M50,50 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+          <text><textPath href="#gate-circle" textLength="286" lengthAdjust="spacing">PRESS TO ENTER • PRESS TO ENTER • PRESS TO ENTER • </textPath></text>
+        </svg>
+        <img src="images/web/logo-white.png" alt="" width="294" height="252">
+      </button>
+
+      <h2 class="gate__title" id="gate-title">Welcome to <em>Sri Tech Associates</em></h2>
+      <p class="gate__lead" id="gate-lead">Turnkey interior fit-out and construction solutions for commercial and residential spaces, from concept to handover.</p>
+
+      <div class="gate__status" aria-live="polite">
+        <div class="gate__bar"><i></i></div>
+        <span class="gate__hint">Loading <b>0</b>%</span>
+      </div>
+    </div>
+
+    <div class="gate__foot" aria-hidden="true">
+      <span>Civil</span><i>•</i><span>Interiors</span><i>•</i><span>Electrical</span><i>•</i><span>Plumbing</span><i>•</i><span>HVAC</span><i>•</i><span>Signage</span>
+    </div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Sri Tech Associates home">
+        <img class="logo__img logo__img--white" src="images/web/logo-white.png" alt="Sri Tech Associates" width="294" height="252">
+        <img class="logo__img logo__img--color" src="images/web/logo.png" alt="" width="294" height="252" aria-hidden="true">
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <div class="nav__item">
+          <a href="projects.html" class="nav__drop">Projects<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></a>
+          <div class="nav__menu" data-project-menu><!-- rendered by main.js --></div>
+        </div>
+        <a href="about.html#process">Our process</a>
+        <a href="about.html#clients">Clients</a>
+      </nav>
+
+      <a href="#contact" class="btn btn--accent btn--sm header__cta">Get a quote</a>
+
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" data-lenis-prevent>
+    <nav>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <div class="mobile-menu__sub" data-project-menu-mobile><!-- rendered by main.js --></div>
+      <a href="about.html#process">Our process</a>
+      <a href="about.html#clients">Clients</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="mobile-menu__foot"><a data-contact="phone-link"><span data-contact="phone"></span></a></p>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ HERO: one service per slide ============ -->
+    <section class="hero" aria-label="Our services">
+      <div class="swiper hero__swiper">
+        <div class="swiper-wrapper">
+          
+          <div class="swiper-slide" data-label="Interior fit-out" data-line="Commercial and residential interiors with custom joinery, feature ceilings and premium finishes.">
+            <img src="images/web/svc-interiors.jpg" alt="Timber baffle ceiling with linear lighting in a corporate breakout area" loading="lazy">
+          </div>
+          <div class="swiper-slide" data-label="Civil works" data-line="Structural alterations, masonry, flooring, false ceilings and waterproofing, executed precisely to approved drawings.">
+            <img src="images/web/svc-civil.jpg" alt="Civil and finishing works in progress on an interior project" fetchpriority="high">
+          </div>
+          <div class="swiper-slide" data-label="Electrical &amp; lighting" data-line="Electrical design, panels, cabling and architectural lighting, installed to safety standards and tested before handover.">
+            <img src="images/web/svc-electrical.jpg" alt="Architectural LED profile lighting above a reception desk" loading="lazy">
+          </div>
+          <div class="swiper-slide" data-label="Plumbing &amp; sanitation" data-line="Water supply, drainage and sanitary installations for commercial kitchens, washrooms and wet areas.">
+            <img src="images/web/svc-plumbing.jpg" alt="Washroom counter with vessel basins and designer mirrors" loading="lazy">
+          </div>
+          <div class="swiper-slide" data-label="HVAC &amp; ventilation" data-line="Heat-load calculation, cassette, split and ducted air conditioning, kitchen exhaust and fresh-air ventilation.">
+            <img src="images/web/svc-ac.jpg" alt="Cassette air conditioning unit installed in a dining space" loading="lazy">
+          </div>
+          <div class="swiper-slide" data-label="Residential interiors" data-line="Modular kitchens, wardrobes and complete home interiors, finished to commercial-grade standards.">
+            <img src="images/web/svc-homes.jpg" alt="Modular kitchen with built-in appliances" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="hero__shade"></div>
+
+      <div class="container hero__content">
+        <div class="hero__text">
+          <p class="eyebrow eyebrow--light hero__eyebrow"><span class="dot"></span><span class="hero__label">Civil works</span></p>
+          <h1 class="hero__title">Turnkey interior solutions, <br><em>from concept to handover.</em></h1>
+          <p class="hero__line">Structural alterations, masonry, flooring, false ceilings and waterproofing, executed precisely to approved drawings.</p>
+          <div class="hero__actions">
+            <a href="services.html" class="btn btn--accent">Explore our services
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost">Request a quote</a>
+          </div>
+        </div>
+
+        <div class="hero__controls">
+          <span class="hero__count" aria-hidden="true"><b class="hero__current">01</b><i></i><span class="hero__total">06</span></span>
+          <span class="hero__progress" aria-hidden="true"><i></i></span>
+          <div class="hero__arrows">
+            <button class="round-btn hero__prev" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+            <button class="round-btn hero__next" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Civil works</span><i>✦</i><span>Interior fit-out</span><i>✦</i><span>Electrical &amp; lighting</span><i>✦</i><span>Plumbing</span><i>✦</i><span>HVAC</span><i>✦</i><span>Signage &amp; branding</span><i>✦</i>
+        <span>Civil works</span><i>✦</i><span>Interior fit-out</span><i>✦</i><span>Electrical &amp; lighting</span><i>✦</i><span>Plumbing</span><i>✦</i><span>HVAC</span><i>✦</i><span>Signage &amp; branding</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT (short) ============ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <p class="eyebrow"><span class="dot"></span>About Sri Tech</p>
+        <p class="about__statement" data-scrub-text>
+          Sri Tech Associates is a turnkey interior and construction company. From civil works and MEP services to interior fit-out and signage, we plan, build and hand over spaces that are ready for business.
+        </p>
+
+        <div class="about__grid">
+          <div class="about__body">
+            <h2 class="h2" data-split>End-to-end execution, <em>one point of contact.</em></h2>
+            <p data-reveal="up">Managing separate contractors for civil, electrical, plumbing and interiors costs time and money. Our in-house teams work from one coordinated plan, keeping your project on schedule, within budget and true to the approved design.</p>
+            <a href="about.html" class="btn btn--dark" data-reveal="up">About Sri Tech
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+
+          <div class="stats">
+            <div class="stat" data-reveal="up">
+              <span class="stat__num"><span data-count="36">0</span>+</span>
+              <span class="stat__label">Projects delivered</span>
+            </div>
+            <div class="stat" data-reveal="up">
+              <span class="stat__num"><span data-count="18">0</span></span>
+              <span class="stat__label">Complete turnkey projects</span>
+            </div>
+            <div class="stat" data-reveal="up">
+              <span class="stat__num"><span data-count="6">0</span></span>
+              <span class="stat__label">In-house service verticals</span>
+            </div>
+            <div class="stat" data-reveal="up">
+              <span class="stat__num"><span data-count="1">0</span></span>
+              <span class="stat__label">Single point of contact</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow eyebrow--light"><span class="dot"></span>Our services</p>
+            <h2 class="h2" data-split>Complete solutions, <em>one partner.</em></h2>
+          </div>
+          <p class="section-head__aside" data-reveal="up">Choose a complete turnkey package or individual services. Every scope is coordinated in a single plan to prevent clashes and rework on site.</p>
+        </div>
+
+        <div class="services__grid">
+          <a class="service" href="services.html#civil" data-reveal="card">
+            <span class="service__no">01</span>
+            <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42h36M10 42V18l14-10 14 10v24M18 42V28h12v14M10 24h28"/></svg>
+            <h3>Civil works</h3>
+            <p>Structural alterations, masonry, partitions, flooring, false ceilings and waterproofing to prepare a sound, finished shell.</p>
+            <span class="service__more">View service <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+
+          <a class="service" href="services.html#interiors" data-reveal="card">
+            <span class="service__no">02</span>
+            <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34V24a4 4 0 0 1 8 0v4h16v-4a4 4 0 0 1 8 0v10zM12 34v6M36 34v6M16 24v-6a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v6"/></svg>
+            <h3>Interior fit-out</h3>
+            <p>Space planning, custom joinery, feature walls, furniture and finishes for commercial and residential interiors.</p>
+            <span class="service__more">View service <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+
+          <a class="service" href="services.html#electrical" data-reveal="card">
+            <span class="service__no">03</span>
+            <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M27 4L11 27h12l-3 17 17-24H25z"/></svg>
+            <h3>Electrical &amp; lighting</h3>
+            <p>Load calculation, cabling, panels and distribution boards, data and CCTV provisions, and architectural lighting.</p>
+            <span class="service__more">View service <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+
+          <a class="service" href="services.html#plumbing" data-reveal="card">
+            <span class="service__no">04</span>
+            <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14h14a6 6 0 0 1 6 6v4M6 8v12M26 24h-4v6h12v-6h-4M28 34v2M24 40c0-2 4-6 4-6s4 4 4 6a4 4 0 0 1-8 0z"/></svg>
+            <h3>Plumbing &amp; sanitation</h3>
+            <p>Water supply and drainage networks, commercial kitchen plumbing, washrooms and sanitary fixtures.</p>
+            <span class="service__more">View service <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+
+          <a class="service" href="services.html#ac" data-reveal="card">
+            <span class="service__no">05</span>
+            <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4v40M6.7 14l34.6 20M6.7 34l34.6-20M18 6l6 5 6-5M18 42l6-5 6 5M5 21l8 3-2 8M43 27l-8-3 2-8M5 27l8-3M43 21l-8 3"/></svg>
+            <h3>HVAC &amp; ventilation</h3>
+            <p>Heat-load calculation, cassette, split and ducted systems, kitchen exhaust and fresh-air ventilation.</p>
+            <span class="service__more">View service <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+
+          <a class="service" href="services.html#signage" data-reveal="card">
+            <span class="service__no">06</span>
+            <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="10" width="40" height="18" rx="2"/><path d="M12 28v14M36 28v14M10 19h8M22 19h16"/></svg>
+            <h3>Signage &amp; branding</h3>
+            <p>Illuminated fascia boards, 3D letters, neon and glow signs and indoor wayfinding, fabricated and installed in-house.</p>
+            <span class="service__more">View service <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY SRI TECH (company commitments) ============ -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="dot"></span>Why choose Sri Tech</p>
+            <h2 class="h2" data-split>Built on <em>clear commitments.</em></h2>
+          </div>
+          <p class="section-head__aside" data-reveal="up">What every client can expect, whether it's a complete turnkey fit-out or a single service.</p>
+        </div>
+
+        <ol class="why__grid">
+          <li class="why__item" data-reveal="card">
+            <span class="why__no">01</span>
+            <h3>Single point of contact</h3>
+            <p>One dedicated contact coordinates design, procurement and site execution from start to finish.</p>
+          </li>
+          <li class="why__item" data-reveal="card">
+            <span class="why__no">02</span>
+            <h3>Integrated planning</h3>
+            <p>Civil, MEP and interior drawings are coordinated before work begins, avoiding rework and delays.</p>
+          </li>
+          <li class="why__item" data-reveal="card">
+            <span class="why__no">03</span>
+            <h3>Transparent costing</h3>
+            <p>A detailed bill of quantities before work starts, with no hidden costs during execution.</p>
+          </li>
+          <li class="why__item" data-reveal="card">
+            <span class="why__no">04</span>
+            <h3>On-time handover</h3>
+            <p>Schedules are planned around your launch date, with testing and commissioning completed before handover.</p>
+          </li>
+        </ol>
+
+        <div class="why__foot" data-reveal="up">
+          <div class="why__sectors">
+            <span>Industries we serve</span>
+            <a href="projects.html?cat=restaurants">Restaurants &amp; QSR</a>
+            <a href="projects.html?cat=retail">Retail &amp; showrooms</a>
+            <a href="projects.html?cat=offices">Corporate offices</a>
+            <a href="projects.html?cat=education">Education</a>
+            <a href="projects.html?cat=halls">Banquet halls</a>
+          </div>
+          <div class="why__links">
+            <a href="about.html#process" class="btn btn--ghost-dark">Our process</a>
+            <a href="projects.html" class="btn btn--dark">View our projects
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__intro">
+          <p class="eyebrow eyebrow--light"><span class="dot"></span>Get in touch</p>
+          <h2 class="h2 h2--xl" data-split>Planning a new <em>project?</em></h2>
+          <p class="contact__lead" data-reveal="up">Share your site location, area and requirements. Our team will schedule a site visit and prepare a detailed proposal. Have questions first? <a class="link-light" href="services.html#faq">Read our FAQs</a>.</p>
+          <ul class="contact__list" data-reveal="up">
+            <li><span>Call / WhatsApp</span><a data-contact="phone-link"><span data-contact="phone"></span></a></li>
+            <li><span>Alternate</span><a data-contact="phone2-link"><span data-contact="phone2"></span></a></li>
+            <li><span>Email</span><a data-contact="email-link"><span data-contact="email"></span></a></li>
+            <li><span>Office</span><span data-contact="address"></span></li>
+          </ul>
+        </div>
+
+        <form class="form" id="enquiry" data-reveal="up" novalidate>
+          <div class="form__row">
+            <label class="field"><span>Your name</span><input name="name" required autocomplete="name"></label>
+            <label class="field"><span>Phone</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+          </div>
+          <div class="form__row">
+            <label class="field"><span>Project type</span>
+              <select name="type">
+                <option>Restaurant / café / QSR</option>
+                <option>Retail store / showroom</option>
+                <option>Office / commercial</option>
+                <option>Residence</option>
+                <option>School / academy</option>
+                <option>Banquet / party hall</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label class="field"><span>Location</span><input name="location" autocomplete="address-level2"></label>
+          </div>
+          <fieldset class="field field--chips">
+            <span>Services required</span>
+            <div class="chip-checks">
+              <label><input type="checkbox" name="scope" value="Complete turnkey" checked><i>Complete turnkey</i></label>
+              <label><input type="checkbox" name="scope" value="Civil works"><i>Civil</i></label>
+              <label><input type="checkbox" name="scope" value="Interior fit-out"><i>Interiors</i></label>
+              <label><input type="checkbox" name="scope" value="Electrical"><i>Electrical</i></label>
+              <label><input type="checkbox" name="scope" value="Plumbing"><i>Plumbing</i></label>
+              <label><input type="checkbox" name="scope" value="HVAC"><i>HVAC</i></label>
+              <label><input type="checkbox" name="scope" value="Signage"><i>Signage</i></label>
+            </div>
+          </fieldset>
+          <label class="field"><span>Project details</span><textarea name="message" rows="3" placeholder="Carpet area, timeline, design status"></textarea></label>
+          <button class="btn btn--accent btn--block" type="submit">Send enquiry on WhatsApp
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="form__note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__big" aria-hidden="true">Sri Tech</div>
+      <div class="footer__grid">
+        <div>
+          <a href="#top" class="logo logo--footer" aria-label="Sri Tech Associates home">
+            <img class="logo__img" src="images/web/logo-white.png" alt="Sri Tech Associates" width="294" height="252" loading="lazy">
+          </a>
+          <p class="footer__tag">Turnkey interior fit-out, civil and MEP solutions for commercial and residential spaces.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="about.html">About us</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="about.html#process">Our process</a><a href="about.html#clients">Clients</a><a href="services.html#faq">FAQs</a>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <a href="services.html#civil">Civil works</a><a href="services.html#interiors">Interior fit-out</a><a href="services.html#electrical">Electrical &amp; lighting</a><a href="services.html#plumbing">Plumbing &amp; sanitation</a><a href="services.html#ac">HVAC &amp; ventilation</a><a href="services.html#signage">Signage &amp; branding</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a data-contact="phone-link"><span data-contact="phone"></span></a>
+          <a data-contact="email-link"><span data-contact="email"></span></a>
+          <span data-contact="address"></span>
+        </div>
+      </div>
+      <div class="footer__base">
+        <span>© <span id="year"></span> Sri Tech Associates. All rights reserved.</span>
+        <a href="#top" class="to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="fab" data-contact="wa-link" target="_blank" rel="noopener" aria-label="Talk to us on WhatsApp">
+    <svg class="fab__ring" viewBox="0 0 100 100" aria-hidden="true">
+      <defs><path id="fab-circle" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
+      <text><textPath href="#fab-circle" textLength="230" lengthAdjust="spacing">TALK TO US • TALK TO US • </textPath></text>
+    </svg>
+    <span class="fab__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg></span>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox__close" aria-label="Close viewer">✕</button>
+    <div class="swiper lightbox__swiper">
+      <div class="swiper-wrapper"></div>
+      <button class="round-btn lightbox__prev" aria-label="Previous image"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button class="round-btn lightbox__next" aria-label="Next image"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      <div class="lightbox__meta"><span class="lightbox__caption"></span><span class="swiper-pagination lightbox__count"></span></div>
+    </div>
+  </div>
+
+  <script src="vendor/swiper-bundle.min.js"></script>
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script src="js/projects-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
